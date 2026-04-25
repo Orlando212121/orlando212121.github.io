@@ -7,9 +7,11 @@
     <style>
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; padding: 30px; max-width: 900px; margin: auto; color: #333; }
         h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
-        h2 { color: #2980b9; margin-top: 25px; }
-        .highlight { background-color: #f8f9fa; padding: 15px; border-left: 5px solid #3498db; margin: 15px 0; }
+        h2 { color: #2980b9; margin-top: 25px; border-left: 4px solid #3498db; padding-left: 10px; }
+        .legal-box { background-color: #fff3cd; padding: 20px; border: 1px solid #ffeeba; border-radius: 8px; margin: 20px 0; }
+        .highlight { background-color: #f8f9fa; padding: 15px; border-radius: 8px; margin: 15px 0; }
         footer { margin-top: 40px; font-size: 0.9em; color: #7f8c8d; border-top: 1px solid #eee; padding-top: 20px; }
+        li { margin-bottom: 10px; }
     </style>
 </head>
 <body>
@@ -17,45 +19,50 @@
     <h1>Política de Privacidad - Mis Registros</h1>
     <p><strong>Última actualización:</strong> 24 de mayo de 2024</p>
 
-    <p>Esta Política de Privacidad describe cómo la aplicación <strong>Mis Registros</strong> (en adelante, "la Aplicación") recopila, utiliza y protege su información.</p>
-
-    <div class="highlight">
-        <h2>1. Propiedad Intelectual y Derechos de Autor</h2>
-        <p>Todo el contenido de la aplicación "Mis Registros", incluyendo pero no limitado a su código fuente, diseño, logotipos, gráficos y funcionalidades, es propiedad exclusiva del desarrollador. Queda estrictamente prohibida la copia, reproducción, distribución, venta o modificación total o parcial de esta aplicación sin el permiso explícito y por escrito del desarrollador. Cualquier uso no autorizado será reportado y sancionado conforme a las leyes de propiedad intelectual vigentes.</p>
+    <div class="legal-box">
+        <h2>1. PROPIEDAD INTELECTUAL Y DERECHOS DE AUTOR</h2>
+        <p><strong>AVISO LEGAL ESTRICTO:</strong> Todo el contenido de la aplicación "Mis Registros", lo que incluye pero no se limita a: su código fuente, arquitectura técnica, algoritmos, diseño gráfico, logotipos, interfaces de usuario y funcionalidades exclusivas, es <strong>propiedad intelectual exclusiva del Desarrollador</strong>.</p>
+        <p>Queda terminantemente prohibido:</p>
+        <ul>
+            <li>La copia, reproducción o clonación total o parcial de la aplicación.</li>
+            <li>La ingeniería inversa, descompilación o intento de extraer el código fuente.</li>
+            <li>La distribución, venta o alquiler de copias no autorizadas de este software.</li>
+            <li>La modificación o creación de obras derivadas basadas en el diseño o funcionalidad de "Mis Registros".</li>
+        </ul>
+        <p>El uso de esta aplicación es para fines estrictamente personales y no comerciales. Cualquier infracción a estos derechos de autor será reportada ante las autoridades competentes y ante Google Play Store, reservándose el desarrollador el derecho de emprender las acciones legales civiles y penales correspondientes.</p>
     </div>
 
-    <h2>2. Información que recopilamos</h2>
-    <p>Nuestra aplicación está diseñada para uso personal y local. No requerimos que cree una cuenta o proporcione datos personales sensibles para su funcionamiento básico.</p>
+    <h2>2. Información y Datos del Usuario</h2>
+    <p>La Aplicación prioriza la privacidad absoluta del usuario. No se requiere registro de cuenta externa ni se solicitan datos de identidad para su funcionamiento básico.</p>
+    <div class="highlight">
+        <ul>
+            <li><strong>Almacenamiento Local (Offline):</strong> Los datos introducidos por el usuario (Nombres, fechas, horarios de inicio/fin y conteo de estudiantes) se guardan exclusivamente en la memoria interna del dispositivo móvil mediante una base de datos segura (Room Database). <strong>Estos datos no se envían a ningún servidor externo bajo el control del desarrollador.</strong></li>
+            <li><strong>Exportación de Datos:</strong> El usuario tiene la potestad de generar archivos .txt con sus registros. La aplicación solicita permiso de escritura en la carpeta de "Descargas" únicamente para este fin y bajo demanda del usuario.</li>
+        </ul>
+    </div>
+
+    <h2>3. Servicios de Terceros y Publicidad</h2>
+    <p>Para mantener la gratuidad de la aplicación, se integran los siguientes servicios de terceros que pueden recopilar identificadores de dispositivo:</p>
     <ul>
-        <li><strong>Registros de Trabajo:</strong> La aplicación almacena los nombres, fechas, horas de inicio/fin y conteo de estudiantes únicamente en la memoria interna de su dispositivo. No subimos estos datos a ningún servidor externo.</li>
-        <li><strong>Archivos y Almacenamiento:</strong> La aplicación solicita acceso a la carpeta de descargas únicamente para exportar sus registros en formato de texto (.txt) cuando usted decide realizar la limpieza del mes.</li>
+        <li><strong>Google AdMob:</strong> Se utiliza para mostrar anuncios. Google puede utilizar identificadores de publicidad (como el AD-ID de Android) para personalizar los anuncios basados en sus intereses.</li>
+        <li><strong>Google Play Billing:</strong> Para la compra de la versión "Premium". El proceso de pago es gestionado íntegramente por Google. El desarrollador no tiene acceso, no recopila ni almacena información financiera como números de tarjetas de crédito.</li>
     </ul>
 
-    <h2>3. Publicidad (Google AdMob)</h2>
-    <p>La Aplicación incluye anuncios para ofrecerse de forma gratuita. Utilizamos Google AdMob como proveedor de publicidad. AdMob puede recopilar datos técnicos como el ID de publicidad de Android para personalizar los anuncios y analizar el rendimiento de la publicidad.</p>
-
-    <h2>4. Compras integradas (Versión Premium)</h2>
-    <p>La aplicación ofrece la opción de eliminar los anuncios mediante un pago único. Todas las transacciones se procesan de forma segura a través del sistema de facturación de Google Play Store. Nosotros no almacenamos ni tenemos acceso a sus datos financieros.</p>
-
-    <h2>5. Responsabilidad de la Clave de Activación</h2>
-    <p>El usuario es el único responsable de la custodia, seguridad y conservación de la clave de activación o estado de compra proporcionado a través de Google Play Store. El desarrollador no se hace responsable por la pérdida, extravío o mal uso de dicha validación por parte del usuario.</p>
-
-    <h2>6. Funcionamiento Offline</h2>
-    <p>Las funciones principales (registro de sesiones, cálculo de horas y guardado de totales) funcionan sin necesidad de conexión a Internet. El acceso a la red se utiliza únicamente para la carga de anuncios y la verificación de la compra de eliminación de publicidad.</p>
-
-    <h2>7. Seguridad y Eliminación de Datos</h2>
-    <p>Esta aplicación no almacena datos personales en servidores externos. Los datos generados (registros de horas) se almacenan localmente. Para eliminar estos datos, el usuario puede:</p>
+    <h2>4. Seguridad y Gestión de Datos</h2>
+    <p>Al ser una aplicación de almacenamiento local, el usuario tiene el control total sobre su información:</p>
     <ul>
-        <li>Borrar registros individualmente desde la lista de sesiones.</li>
-        <li>Usar la función "Limpiar mes" para vaciar la base de datos actual.</li>
-        <li>Desinstalar la aplicación por completo, lo cual eliminará todos los archivos locales asociados.</li>
+        <li><strong>Eliminación de datos:</strong> El usuario puede borrar sus registros en cualquier momento a través de la función "Limpiar mes" o desinstalando la aplicación.</li>
+        <li><strong>Cifrado:</strong> Los servicios de Google (AdMob y Facturación) utilizan protocolos de comunicación cifrados para proteger la transferencia de identificadores técnicos.</li>
     </ul>
 
-    <h2>8. Contacto</h2>
-    <p>Si tiene alguna pregunta sobre esta política de privacidad, puede escribir a: <strong>orlandoni011968@gmail.com</strong></p>
+    <h2>5. Responsabilidad del Usuario</h2>
+    <p>El desarrollador no se hace responsable por la pérdida de datos derivada de fallos físicos del dispositivo, borrados accidentales o desinstalación de la app sin previo respaldo (exportación .txt). Asimismo, la custodia de la validación de la compra Premium recae sobre la cuenta de Google Play del usuario.</p>
+
+    <h2>6. Contacto y Soporte</h2>
+    <p>Para consultas sobre esta política o el funcionamiento de la app, contacte a: <strong>orlandoni011968@gmail.com</strong></p>
 
     <footer>
-        <p>&copy; 2024 Mis Registros. Todos los derechos reservados.</p>
+        <p>&copy; 2024 Mis Registros. Desarrollado por Orlando Ni. Todos los derechos reservados bajo las leyes internacionales de propiedad intelectual.</p>
     </footer>
 
 </body>
